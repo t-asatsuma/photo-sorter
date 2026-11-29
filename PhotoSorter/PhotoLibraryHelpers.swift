@@ -1,4 +1,5 @@
 import Photos
+import PhotosUI
 import UIKit
 
 /// 試作用の設定（仕様確認の結果でここを切り替える）

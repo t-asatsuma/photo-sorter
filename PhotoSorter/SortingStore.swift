@@ -128,7 +128,7 @@ final class SortingStore: ObservableObject {
         let assets = UncheckedBox(PHAsset.fetchAssets(withLocalIdentifiers: ids, options: nil))
         do {
             try await PHPhotoLibrary.shared().performChanges {
-                PHAssetChange.deleteAssets(assets.value)
+                PHAssetChangeRequest.deleteAssets(assets.value)
             }
         } catch {
             if let photosError = error as? PHPhotosError, photosError.code == .userCancelled {
