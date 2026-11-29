@@ -1,0 +1,36 @@
+# 写真仕分けアプリ（A-003）未署名ビルド
+# 署名は AltStore 側で行うため、ここでは署名しない（CODE_SIGNING_ALLOWED=NO）。
+workflows:
+  ios-unsigned:
+    name: iOS 未署名ビルド（AltStore用）
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: latest
+    scripts:
+      - name: Xcode バージョン確認
+        script: xcodebuild -version
+      - name: 未署名でビルド
+        script: |
+          set -eo pipefail
+          xcodebuild \
+            -project PhotoSorter.xcodeproj \
+            -target PhotoSorter \
+            -configuration Release \
+            -sdk iphoneos \
+            SYMROOT="$CM_BUILD_DIR/build" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+      - name: build.ipa を作成（Payload に .app を入れて zip）
+        script: |
+          set -eo pipefail
+          cd "$CM_BUILD_DIR"
+          rm -rf Payload build.ipa
+          mkdir Payload
+          cp -R build/Release-iphoneos/PhotoSorter.app Payload/
+          zip -qry build.ipa Payload
+          ls -lh build.ipa
+    artifacts:
+      - build.ipa

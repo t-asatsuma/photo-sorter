@@ -1,0 +1,278 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		A00300000000000000000200 /* PhotoSorterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000100 /* PhotoSorterApp.swift */; };
+		A00300000000000000000201 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000101 /* ContentView.swift */; };
+		A00300000000000000000202 /* SortingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000102 /* SortingView.swift */; };
+		A00300000000000000000203 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000103 /* ReviewView.swift */; };
+		A00300000000000000000204 /* PermissionDeniedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000104 /* PermissionDeniedView.swift */; };
+		A00300000000000000000205 /* AssetImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000105 /* AssetImageView.swift */; };
+		A00300000000000000000206 /* SortingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000106 /* SortingStore.swift */; };
+		A00300000000000000000207 /* PhotoLibraryHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000107 /* PhotoLibraryHelpers.swift */; };
+		A00300000000000000000208 /* StateFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00300000000000000000108 /* StateFile.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00300000000000000000005 /* PhotoSorter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoSorter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00300000000000000000100 /* PhotoSorterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSorterApp.swift; sourceTree = "<group>"; };
+		A00300000000000000000101 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00300000000000000000102 /* SortingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SortingView.swift; sourceTree = "<group>"; };
+		A00300000000000000000103 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		A00300000000000000000104 /* PermissionDeniedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionDeniedView.swift; sourceTree = "<group>"; };
+		A00300000000000000000105 /* AssetImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetImageView.swift; sourceTree = "<group>"; };
+		A00300000000000000000106 /* SortingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SortingStore.swift; sourceTree = "<group>"; };
+		A00300000000000000000107 /* PhotoLibraryHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryHelpers.swift; sourceTree = "<group>"; };
+		A00300000000000000000108 /* StateFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateFile.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00300000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00300000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000003 /* PhotoSorter */,
+				A00300000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00300000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000005 /* PhotoSorter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000003 /* PhotoSorter */ = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000100 /* PhotoSorterApp.swift */,
+				A00300000000000000000101 /* ContentView.swift */,
+				A00300000000000000000102 /* SortingView.swift */,
+				A00300000000000000000103 /* ReviewView.swift */,
+				A00300000000000000000104 /* PermissionDeniedView.swift */,
+				A00300000000000000000105 /* AssetImageView.swift */,
+				A00300000000000000000106 /* SortingStore.swift */,
+				A00300000000000000000107 /* PhotoLibraryHelpers.swift */,
+				A00300000000000000000108 /* StateFile.swift */,
+			);
+			path = PhotoSorter;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00300000000000000000006 /* PhotoSorter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0030000000000000000000B /* Build configuration list for PBXNativeTarget "PhotoSorter" */;
+			buildPhases = (
+				A00300000000000000000007 /* Sources */,
+				A00300000000000000000008 /* Frameworks */,
+				A00300000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoSorter;
+			productName = PhotoSorter;
+			productReference = A00300000000000000000005 /* PhotoSorter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00300000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A00300000000000000000006 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A0030000000000000000000A /* Build configuration list for PBXProject "PhotoSorter" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				Base,
+			);
+			mainGroup = A00300000000000000000002;
+			productRefGroup = A00300000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00300000000000000000006 /* PhotoSorter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00300000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00300000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00300000000000000000200 /* PhotoSorterApp.swift in Sources */,
+				A00300000000000000000201 /* ContentView.swift in Sources */,
+				A00300000000000000000202 /* SortingView.swift in Sources */,
+				A00300000000000000000203 /* ReviewView.swift in Sources */,
+				A00300000000000000000204 /* PermissionDeniedView.swift in Sources */,
+				A00300000000000000000205 /* AssetImageView.swift in Sources */,
+				A00300000000000000000206 /* SortingStore.swift in Sources */,
+				A00300000000000000000207 /* PhotoLibraryHelpers.swift in Sources */,
+				A00300000000000000000208 /* StateFile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A0030000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A0030000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A0030000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "写真仕分け";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "写真を1枚ずつ表示して「残す／削除候補」に仕分けるために使います。写真が端末の外に送られることはありません。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.photosorter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A0030000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "写真仕分け";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "写真を1枚ずつ表示して「残す／削除候補」に仕分けるために使います。写真が端末の外に送られることはありません。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.photosorter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0030000000000000000000A /* Build configuration list for PBXProject "PhotoSorter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0030000000000000000000C /* Debug */,
+				A0030000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0030000000000000000000B /* Build configuration list for PBXNativeTarget "PhotoSorter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0030000000000000000000E /* Debug */,
+				A0030000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00300000000000000000001 /* Project object */;
+}
