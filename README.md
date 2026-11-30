@@ -7,11 +7,7 @@
 
 ## スクリーンショット
 
-撮影前です。撮る画面と置き場所は [docs/screenshots/README.md](docs/screenshots/README.md) にまとめています。
-
-| 仕分けの完了画面 | 削除候補の確認（候補なし） | アクセス拒否時の案内 |
-|---|---|---|
-| ![仕分けの完了画面](docs/screenshots/01-finished.png) | ![削除候補の確認](docs/screenshots/02-review-empty.png) | ![アクセス拒否時の案内](docs/screenshots/03-permission-denied.png) |
+準備中です。撮る画面と置き場所は [docs/screenshots/README.md](docs/screenshots/README.md) にまとめています。
 
 ## できること
 
