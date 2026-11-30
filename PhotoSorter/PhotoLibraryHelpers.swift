@@ -9,38 +9,6 @@ enum AppConfig {
     static let allowICloudDownload = true
 }
 
-/// 写真1枚の容量
-enum SizeInfo: Equatable {
-    case known(Int64)
-    case unknown
-}
-
-enum AssetSize {
-    /// 写真に含まれる全リソース（元画像・編集後画像・Live Photo の動画など）の合計バイト数。
-    /// 1つでも取れないものがあれば推定せず nil を返す。
-    /// 注意：fileSize は PHAssetResource の公開APIではない（KVCで読む）。
-    /// キーが無い場合はクラッシュしないよう事前に確認し、「容量不明」扱いにする。
-    static func bytes(of asset: PHAsset) -> Int64? {
-        let resources = PHAssetResource.assetResources(for: asset)
-        guard !resources.isEmpty else { return nil }
-        let selector = NSSelectorFromString("fileSize")
-        var total: Int64 = 0
-        for resource in resources {
-            guard resource.responds(to: selector),
-                  let number = resource.value(forKey: "fileSize") as? NSNumber else {
-                return nil
-            }
-            total += number.int64Value
-        }
-        return total
-    }
-
-    /// 1MB = 1,000,000 バイト（iPhone の設定アプリと同じ十進表記）
-    static func formatMB(_ bytes: Int64) -> String {
-        String(format: "%.1fMB", Double(bytes) / 1_000_000)
-    }
-}
-
 /// 画像の読み込み。低画質→高画質の順に届くので AsyncStream で流す
 final class ImageLoader {
     static let shared = ImageLoader()

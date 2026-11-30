@@ -33,7 +33,7 @@ struct SortingView: View {
     }
 }
 
-/// 画面上部の枚数・容量表示
+/// 画面上部の枚数表示
 struct StatusHeader: View {
     @EnvironmentObject private var store: SortingStore
 

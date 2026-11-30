@@ -11,7 +11,6 @@ final class SortingStore: ObservableObject {
     @Published private(set) var candidateIDs: [String] = []
     @Published private(set) var currentAsset: PHAsset?
     @Published private(set) var canUndo = false
-    @Published private(set) var sizes: [String: SizeInfo] = [:]
 
     private var fetchResult: PHFetchResult<PHAsset>?
     private var orderedIDs: [String] = []
@@ -81,7 +80,6 @@ final class SortingStore: ObservableObject {
             currentID = firstUnsortedID()
         }
         refreshDerived()
-        computeSizes(for: candidateIDs.filter { sizes[$0] == nil })
         isLoading = false
     }
 
@@ -99,7 +97,6 @@ final class SortingStore: ObservableObject {
         StateFile.save(state)
         currentID = firstUnsortedID()
         refreshDerived()
-        if decision == .delete { computeSizes(for: [id]) }
     }
 
     /// 直前の1枚だけ仕分けを取り消す
@@ -138,7 +135,6 @@ final class SortingStore: ObservableObject {
         }
         for id in ids {
             state.decisions[id] = nil
-            sizes[id] = nil
         }
         if let last = state.lastSortedID, ids.contains(last) {
             state.lastSortedID = nil
@@ -150,19 +146,9 @@ final class SortingStore: ObservableObject {
 
     // MARK: - 表示用
 
-    /// 例：「削除候補 5枚・合計23.4MB」
+    /// 例：「削除候補 5枚」
     var candidateSummary: String {
-        let count = candidateIDs.count
-        guard count > 0 else { return "削除候補 0枚" }
-        var total: Int64 = 0
-        for id in candidateIDs {
-            switch sizes[id] {
-            case .known(let bytes): total += bytes
-            case .unknown: return "削除候補 \(count)枚（容量不明）"
-            case nil: return "削除候補 \(count)枚（容量を計算中）"
-            }
-        }
-        return "削除候補 \(count)枚・合計\(AssetSize.formatMB(total))"
+        "削除候補 \(candidateIDs.count)枚"
     }
 
     // MARK: - 内部処理
@@ -189,30 +175,5 @@ final class SortingStore: ObservableObject {
         } else {
             canUndo = false
         }
-    }
-
-    private func computeSizes(for ids: [String]) {
-        guard !ids.isEmpty else { return }
-        let store = self
-        Task.detached(priority: .utility) {
-            var result: [String: SizeInfo] = [:]
-            let fetched = PHAsset.fetchAssets(withLocalIdentifiers: ids, options: nil)
-            fetched.enumerateObjects { asset, _, _ in
-                if let bytes = AssetSize.bytes(of: asset) {
-                    result[asset.localIdentifier] = .known(bytes)
-                } else {
-                    result[asset.localIdentifier] = .unknown
-                }
-            }
-            for id in ids where result[id] == nil {
-                result[id] = .unknown
-            }
-            let finished = result
-            await store.mergeSizes(finished)
-        }
-    }
-
-    private func mergeSizes(_ newSizes: [String: SizeInfo]) {
-        sizes.merge(newSizes) { _, new in new }
     }
 }
