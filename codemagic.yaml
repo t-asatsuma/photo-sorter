@@ -1,4 +1,4 @@
-# 写真仕分けアプリ（A-003）未署名ビルド
+# 写真仕分けアプリ 未署名ビルド
 # 署名は AltStore 側で行うため、ここでは署名しない（CODE_SIGNING_ALLOWED=NO）。
 workflows:
   ios-unsigned:
